@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade</title>
+<meta name="description" content="Política de Privacidade do Aplicativo: quais dados coletamos, como usamos, com quem compartilhamos e como exercer seus direitos (LGPD).">
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --text:#1b1f24; --muted:#5b6570;
+    --accent:#1a56db; --border:#e3e7ec; --code:#f0f2f5;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1116; --card:#161b22; --text:#e6edf3; --muted:#9aa5b1;
+      --accent:#6c9bff; --border:#262d36; --code:#1d232b;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:32px 20px 80px}
+  header.top{
+    padding-bottom:20px;border-bottom:1px solid var(--border);margin-bottom:28px;
+  }
+  nav a{
+    color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;
+    padding:6px 12px;border:1px solid var(--border);border-radius:999px;
+    display:inline-block;margin:0 8px 0 0;
+  }
+  nav a:hover{color:var(--accent);border-color:var(--accent)}
+  nav a[aria-current="page"]{color:#fff;background:var(--accent);border-color:var(--accent)}
+  h1{font-size:clamp(26px,5vw,34px);line-height:1.2;letter-spacing:-.02em;margin:0 0 8px}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 32px}
+  .card{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:24px;margin-bottom:24px;
+  }
+  h2{font-size:20px;margin:36px 0 12px;letter-spacing:-.01em;scroll-margin-top:20px}
+  h3{font-size:16px;margin:24px 0 8px}
+  p,li{color:var(--text)}
+  ul,ol{padding-left:22px}
+  li{margin:6px 0}
+  a{color:var(--accent)}
+  code{background:var(--code);padding:2px 6px;border-radius:5px;font-size:14px}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--code);font-weight:600}
+  .toc{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 24px}
+  .toc ol{margin:8px 0 0;padding-left:20px;columns:2;column-gap:28px}
+  @media (max-width:560px){.toc ol{columns:1}}
+  .toc a{text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  footer{
+    margin-top:48px;padding-top:20px;border-top:1px solid var(--border);
+    color:var(--muted);font-size:14px;
+  }
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <nav>
+      <a href="/politica-de-privacidade" aria-current="page">Política de Privacidade</a>
+      <a href="/termos-de-uso">Termos de Uso</a>
+    </nav>
+  </header>
+
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Última atualização: 28 de julho de 2026 &nbsp;·&nbsp; Vigência imediata</p>
+
+  <div class="card">
+    <p>Esta Política de Privacidade descreve como este aplicativo ("Aplicativo", "nós")
+    coleta, utiliza, armazena, compartilha e protege dados pessoais de seus usuários ("você"), em conformidade
+    com a <strong>Lei nº 13.709/2018 (Lei Geral de Proteção de Dados — LGPD)</strong> e com as políticas da
+    plataforma Meta (Facebook, Instagram, WhatsApp e Messenger).</p>
+    <p style="margin-bottom:0">Ao criar uma conta, autenticar-se via Login do Facebook/Instagram ou utilizar
+    qualquer funcionalidade do Aplicativo, você declara ter lido e compreendido esta Política.</p>
+  </div>
+
+  <div class="toc">
+    <strong>Conteúdo</strong>
+    <ol>
+      <li><a href="#controlador">Controlador dos dados</a></li>
+      <li><a href="#dados">Dados que coletamos</a></li>
+      <li><a href="#meta">Dados vindos da Meta</a></li>
+      <li><a href="#finalidades">Finalidades e bases legais</a></li>
+      <li><a href="#compartilhamento">Compartilhamento</a></li>
+      <li><a href="#cookies">Cookies e rastreadores</a></li>
+      <li><a href="#retencao">Prazo de retenção</a></li>
+      <li><a href="#seguranca">Segurança</a></li>
+      <li><a href="#direitos">Seus direitos</a></li>
+      <li><a href="#exclusao">Exclusão de dados</a></li>
+      <li><a href="#menores">Menores de idade</a></li>
+      <li><a href="#internacional">Transferência internacional</a></li>
+      <li><a href="#alteracoes">Alterações</a></li>
+      <li><a href="#contato">Contato e Encarregado</a></li>
+    </ol>
+  </div>
+
+  <h2 id="controlador">1. Controlador dos dados</h2>
+  <p>O controlador dos dados pessoais tratados por meio deste Aplicativo é a pessoa jurídica responsável por
+  sua operação e disponibilização, que define as finalidades e os meios do tratamento descritos nesta
+  Política.</p>
+  <p>Para qualquer assunto relacionado a privacidade e proteção de dados, utilize o canal oficial:
+  <a href="mailto:privacidade@exemplo.com">privacidade@exemplo.com</a>.</p>
+
+  <h2 id="dados">2. Dados que coletamos</h2>
+
+  <h3>2.1. Dados fornecidos por você</h3>
+  <ul>
+    <li><strong>Cadastro:</strong> nome completo, e-mail, telefone, data de nascimento e senha (armazenada de forma criptografada).</li>
+    <li><strong>Identificação:</strong> CPF e documento de identidade, quando exigido por obrigação legal ou regulatória.</li>
+    <li><strong>Comunicações:</strong> mensagens, solicitações de suporte, avaliações e respostas a pesquisas.</li>
+  </ul>
+
+  <h3>2.2. Dados coletados automaticamente</h3>
+  <ul>
+    <li><strong>Dados do dispositivo:</strong> modelo, sistema operacional e versão, idioma, fuso horário, identificadores de publicidade (IDFA/AAID).</li>
+    <li><strong>Dados de conexão:</strong> endereço IP, data e hora de acesso, provedor.</li>
+    <li><strong>Dados de uso:</strong> telas visitadas, cliques, tempo de sessão, funcionalidades utilizadas, erros e travamentos.</li>
+  </ul>
+
+  <h3>2.3. Dados que <em>não</em> coletamos</h3>
+  <p>Não coletamos dados sensíveis (origem racial, convicção religiosa, opinião política, filiação sindical,
+  dados de saúde ou vida sexual, dado genético ou biométrico) e não acessamos sua lista de contatos, câmera,
+  microfone ou galeria sem sua autorização expressa no sistema operacional.</p>
+
+  <h2 id="meta">3. Dados recebidos da plataforma Meta</h2>
+  <p>Se você optar por entrar com <strong>Login do Facebook</strong> ou <strong>Login do Instagram</strong>,
+  recebemos da Meta apenas as informações que você autorizar na tela de permissões, tipicamente:</p>
+  <table>
+    <thead><tr><th>Permissão</th><th>Dado recebido</th><th>Para que usamos</th></tr></thead>
+    <tbody>
+      <tr><td><code>public_profile</code></td><td>Nome, foto de perfil, ID de usuário do app</td><td>Criar e identificar sua conta</td></tr>
+      <tr><td><code>email</code></td><td>Endereço de e-mail cadastrado na Meta</td><td>Autenticação, recuperação de acesso e comunicações essenciais</td></tr>
+    </tbody>
+  </table>
+  <p>Não publicamos nada em seu nome, não enviamos mensagens aos seus contatos e não acessamos suas
+  conversas. Você pode revogar o acesso do Aplicativo a qualquer momento em
+  <em>Configurações → Apps e sites</em> na sua conta Meta — nesse caso, os dados já recebidos serão
+  eliminados conforme a seção 10.</p>
+
+  <h2 id="finalidades">4. Finalidades do tratamento e bases legais</h2>
+  <table>
+    <thead><tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr></thead>
+    <tbody>
+      <tr><td>Criar, autenticar e manter sua conta; prestar as funcionalidades contratadas</td><td>Execução de contrato — art. 7º, V</td></tr>
+      <tr><td>Prevenção a fraude, uso indevido e segurança da informação</td><td>Legítimo interesse — art. 7º, IX</td></tr>
+      <tr><td>Cumprimento de obrigações legais, regulatórias e fiscais</td><td>Obrigação legal — art. 7º, II</td></tr>
+      <tr><td>Análises estatísticas e melhoria do Aplicativo (dados agregados)</td><td>Legítimo interesse — art. 7º, IX</td></tr>
+      <tr><td>Envio de comunicações promocionais e personalização de anúncios</td><td>Consentimento — art. 7º, I (revogável a qualquer momento)</td></tr>
+      <tr><td>Exercício regular de direitos em processo judicial ou administrativo</td><td>Art. 7º, VI</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="compartilhamento">5. Com quem compartilhamos</h2>
+  <p>Não vendemos dados pessoais. Compartilhamos o mínimo necessário com:</p>
+  <ul>
+    <li><strong>Provedores de infraestrutura e hospedagem</strong> (servidores, banco de dados, backup);</li>
+    <li><strong>Ferramentas de análise e atribuição</strong>, como Meta Pixel / Conversions API e provedores de analytics, para medir desempenho e eficácia de campanhas;</li>
+    <li><strong>Meios de pagamento e antifraude</strong>, quando houver transação financeira;</li>
+    <li><strong>Autoridades públicas</strong>, mediante requisição legal, ordem judicial ou obrigação regulatória.</li>
+  </ul>
+  <p>Todos os operadores atuam sob contrato que os obriga a tratar os dados exclusivamente conforme nossas
+  instruções e a adotar medidas de segurança compatíveis.</p>
+
+  <h2 id="cookies">6. Cookies e tecnologias de rastreamento</h2>
+  <p>Utilizamos cookies e SDKs para manter sua sessão ativa, lembrar preferências, medir audiência e, quando
+  autorizado, personalizar anúncios. Cookies estritamente necessários não podem ser desativados sem prejuízo
+  ao funcionamento. Os demais dependem do seu consentimento e podem ser gerenciados nas configurações do
+  Aplicativo ou do seu navegador/sistema operacional.</p>
+
+  <h2 id="retencao">7. Por quanto tempo guardamos</h2>
+  <ul>
+    <li><strong>Dados de conta:</strong> enquanto a conta estiver ativa e por até <strong>6 meses</strong> após o encerramento.</li>
+    <li><strong>Registros de acesso a aplicação:</strong> <strong>6 meses</strong>, conforme art. 15 do Marco Civil da Internet (Lei nº 12.965/2014).</li>
+    <li><strong>Documentos fiscais e financeiros:</strong> <strong>5 anos</strong>, conforme legislação aplicável.</li>
+    <li><strong>Dados necessários à defesa em litígios:</strong> até o fim dos prazos prescricionais aplicáveis.</li>
+  </ul>
+  <p>Encerrados os prazos, os dados são eliminados ou anonimizados de forma irreversível.</p>
+
+  <h2 id="seguranca">8. Segurança da informação</h2>
+  <p>Adotamos medidas técnicas e administrativas para proteger seus dados, incluindo criptografia em trânsito
+  (TLS) e em repouso, controle de acesso baseado em função, registro de auditoria, segregação de ambientes e
+  backups periódicos. Nenhum sistema é totalmente imune; em caso de incidente de segurança com risco
+  relevante, comunicaremos você e a ANPD nos prazos legais.</p>
+
+  <h2 id="direitos">9. Seus direitos como titular</h2>
+  <p>Você pode, a qualquer momento e gratuitamente, solicitar:</p>
+  <ul>
+    <li>confirmação da existência de tratamento e acesso aos seus dados;</li>
+    <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+    <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade;</li>
+    <li>portabilidade a outro fornecedor;</li>
+    <li>informação sobre com quem compartilhamos seus dados;</li>
+    <li>revogação do consentimento;</li>
+    <li>oposição a tratamento fundado em legítimo interesse;</li>
+    <li>revisão de decisões tomadas exclusivamente por meios automatizados.</li>
+  </ul>
+  <p>Basta escrever para <a href="mailto:privacidade@exemplo.com">privacidade@exemplo.com</a>. Responderemos
+  em até <strong>15 dias</strong>. Poderemos solicitar informações adicionais para confirmar sua identidade
+  antes de atender ao pedido.</p>
+
+  <h2 id="exclusao">10. Como excluir seus dados</h2>
+  <p>Você pode solicitar a exclusão completa da sua conta e dos dados associados por qualquer destes caminhos:</p>
+  <ol>
+    <li>No Aplicativo: <em>Perfil → Configurações → Excluir minha conta</em>;</li>
+    <li>Por e-mail para <a href="mailto:privacidade@exemplo.com">privacidade@exemplo.com</a>, com o assunto "Exclusão de dados";</li>
+    <li>Removendo o Aplicativo em <em>Configurações → Apps e sites</em> na sua conta Meta.</li>
+  </ol>
+  <p>A exclusão é processada em até <strong>30 dias</strong>, ressalvados os dados que devemos preservar por
+  obrigação legal (seção 7). Confirmaremos a conclusão por e-mail.</p>
+
+  <h2 id="menores">11. Menores de idade</h2>
+  <p>O Aplicativo é destinado exclusivamente a pessoas com <strong>18 anos ou mais</strong>. Não coletamos
+  intencionalmente dados de crianças ou adolescentes. Identificado cadastro de menor, a conta será encerrada e
+  os dados eliminados. Se você é responsável legal e suspeita que um menor forneceu dados, contate-nos.</p>
+
+  <h2 id="internacional">12. Transferência internacional de dados</h2>
+  <p>Alguns provedores podem processar dados em servidores fora do Brasil. Nesses casos, garantimos que a
+  transferência ocorra para países com grau de proteção adequado ou mediante cláusulas contratuais
+  específicas, conforme os arts. 33 a 36 da LGPD.</p>
+
+  <h2 id="alteracoes">13. Alterações desta Política</h2>
+  <p>Esta Política pode ser atualizada para refletir mudanças legais, regulatórias ou no Aplicativo. A data de
+  última atualização sempre constará no topo desta página. Alterações materiais serão comunicadas por e-mail
+  ou por aviso no Aplicativo com antecedência razoável.</p>
+
+  <h2 id="contato">14. Contato e Encarregado (DPO)</h2>
+  <p>Dúvidas, solicitações ou reclamações sobre privacidade podem ser encaminhadas ao Encarregado pelo
+  tratamento de dados pessoais por meio do e-mail
+  <a href="mailto:privacidade@exemplo.com">privacidade@exemplo.com</a>.</p>
+  <p>Você também pode registrar reclamação junto à
+  <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">Autoridade Nacional de Proteção de Dados (ANPD)</a>.</p>
+
+  <footer>
+    <a href="/termos-de-uso">Termos de Uso</a>
+  </footer>
+
+</div>
+</body>
+</html>
